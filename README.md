@@ -1,4 +1,4 @@
-[![Hudson Capanema — Engenharia, Pesquisa e Tecnologia](assets/banner.jpg)](https://eletroeletronica.com.br)
+[![Hudson Capanema — Engenharia, Pesquisa e Tecnologia](assets/banner_github.png)](https://eletroeletronica.com.br)
 
 ## Sobre mim
 
